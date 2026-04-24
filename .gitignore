@@ -1,0 +1,24 @@
+# Cloud / archive: do not commit local tooling or secrets
+**/venv/
+**/.venv/
+**/node_modules/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.env
+.env.*
+!.env.example
+
+# Build outputs
+tidy-up/dist/
+fdemo1/frontend/react/
+
+# IDE / local Cursor (optional: remove from git with git rm -r --cached .cursor)
+.cursor/
+
+# Saved web mirrors (not part of the app)
+rapidkl/
+
+# OS
+.DS_Store
+Thumbs.db
